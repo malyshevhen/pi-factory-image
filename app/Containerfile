@@ -1,6 +1,6 @@
 # Hello-world app: serves its own version on :8080.
 # Replace with the real application; keep the version label and a health endpoint.
-FROM docker.io/library/alpine:3.24
+FROM docker.io/library/alpine:3.25
 
 ARG APP_VERSION=dev
 LABEL org.opencontainers.image.version=$APP_VERSION
